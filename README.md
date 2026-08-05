@@ -1,10 +1,35 @@
-# Recipe Search & Meal Planner - Backend Server
+# 🍽️ Recipe Search & Meal Planner
 
-A comprehensive Node.js and Express-based backend server for the Recipe Search & Meal Planner application with MongoDB integration, real-time features using Socket.IO, and extensive data management capabilities.
+A modern full-stack web application that enables users to discover recipes, explore detailed cooking instructions, and create personalized meal plans. Built with React, Node.js, Express.js, and MongoDB, the application focuses on delivering a seamless and responsive user experience.
 
-lopment |
-| `JWT_SECRET` | JWT signing key | your_jwt_secret_key |
-| `JWT_EXPIRE` | Token expiration | 7d |
-| `BCRYPT_ROUNDS` | Password hash rounds | 10 |
-| `SESSION_SECRET` | Session encryption key | your_session_secret_key |
-| `CORS_ORIGIN` | Frontend URL | http://localhost:3000 |
+## 🌐 Live Demo
+
+🔗 **Live Application:** https://your-live-link.com
+
+## 📂 Source Code
+
+🔗 **GitHub Repository:** https://github.com/Anmol339607/recipe-mealplanner-backend
+
+## ✨ Features
+
+- 🔍 Search recipes by name or ingredients
+- 📖 View detailed recipe information
+- 📅 Create and manage personalized meal plans
+- 📱 Responsive design for desktop and mobile
+- ⚡ Fast and interactive user interface
+- 💾 Store meal planning data using MongoDB
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
