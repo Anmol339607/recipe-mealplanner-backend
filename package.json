@@ -16,7 +16,7 @@
     "express",
     "nodejs"
   ],
-  "author": "Kundan Kumar",
+  "author": "Anmol Gautam",
   "license": "MIT",
   "dependencies": {
     "express": "^4.18.2",
